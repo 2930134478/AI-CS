@@ -176,11 +176,11 @@ Paste before `</body>`. Point iframe `src` to `https://your-domain/chat`. The pa
 
 ## Star History
 
-<a href="https://www.star-history.com/#2930134478/AI-CS&Date">
+<a href="https://star-history.dera.page/#2930134478/AI-CS&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=2930134478/AI-CS&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=2930134478/AI-CS&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=2930134478/AI-CS&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=2930134478/AI-CS&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=2930134478/AI-CS&type=Date" />
+    <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=2930134478/AI-CS&type=Date" />
   </picture>
 </a>
 
